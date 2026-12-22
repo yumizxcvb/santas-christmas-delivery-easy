@@ -1,0 +1,11 @@
+{
+  "name": "santas-christmas-delivery-easy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Santa's Christmas Delivery – Easy Version (國小低年級聖誕節英文遊戲，20 戶人家，圖片猜單字 10 題 + 英翻中 10 題)",
+  "scripts": {
+    "build": "echo Static site ready - no build step required.",
+    "dev": "echo Open index.html directly or serve with any static server."
+  },
+  "keywords": ["christmas", "english-learning", "kids-game", "elementary", "easy-version"]
+}
